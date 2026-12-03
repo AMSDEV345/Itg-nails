@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 import "./App.css";
 
 const WHATSAPP = "2349017842279";
-const INSTAGRAM_URL = "https://www.instagram.com/itg_nails_26";
+const INSTAGRAM_URL = "https://www.instagram.com/itg.nails?avpt=MW83bHR4bG5yYjB6bA==";
 const TIKTOK_URL = "https://www.tiktok.com/@itg_nails";
 const LOGO = "/gallery/itglogo.jpg";
 
